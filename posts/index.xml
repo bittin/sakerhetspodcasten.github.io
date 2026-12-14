@@ -3,7 +3,17 @@
         <title>All Posts - Säkerhetspodcasten</title>
         <link>https://sakerhetspodcasten.se/posts/</link>
         <description>All Posts | Säkerhetspodcasten</description>
-        <generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Mon, 30 Nov 2026 16:02:00 &#43;0000</lastBuildDate><atom:link href="https://sakerhetspodcasten.se/posts/" rel="self" type="application/rss+xml" /><item>
+        <generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Mon, 14 Dec 2026 08:42:00 &#43;0000</lastBuildDate><atom:link href="https://sakerhetspodcasten.se/posts/" rel="self" type="application/rss+xml" /><item>
+    <title>Säkerhetspodcasten #314 - Artificiell Intelligens</title>
+    <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_314_artificiell_intelligens/</link>
+    <pubDate>Mon, 14 Dec 2026 08:42:00 &#43;0000</pubDate>
+    <author>Author</author>
+    <guid>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_314_artificiell_intelligens/</guid>
+    <description><![CDATA[AI för angripare, bug-bounties, attackmål, försvarare! FBI-varningen om Artex gör en uppföljning av AI-temat aktuellt!
+Diskussionspunkter:
+AI ur angriparperspektiv – Hur AI kan användas offensivt vid red teaming och penetrationstestning (som uppföljning på tidigare avsnitt om Mythos och Curl från maj). AI i bug bounty-kontext – Hur bug bounty-världen har förändrats sedan AI kom in i bilden och om den fortfarande finns kvar. AI som attackyta – Sårbarheter i moderna AI-plattformar, såsom agent corruption, prompt injections och manipulation.]]></description>
+</item>
+<item>
     <title>Säkerhetspodcasten #313 - Ostrukturerat V.49</title>
     <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_313_ostrukturerat_v_49/</link>
     <pubDate>Mon, 30 Nov 2026 16:02:00 &#43;0000</pubDate>
@@ -94,16 +104,6 @@ Lyssna mp3, längd: 41:00 Plugs OWASP Gotheburg: BBQ with friends - Post summer 
     <description><![CDATA[Microsoft / Nighmare Eclipse drama, Bumsrake FreeBSD KTLS kernel sårbarhet, FFmpeg sårbarheter, CI/CD säkerhet: (Boost Security Labs, Bumblebee, Härda din NPM/Bun mot Supply Chain Hell), Arch User Repository (AUR) Supply Chain Hell, AI: (Facebook FAIL, Fable/Mythos, driver sårbarheter), Frostig webläsare!
 Lyssna:
 mp3, längd: 01:04:24 Microsoft&rsquo;s Nighmare Eclipse drama Nighmare Eclipse fortsätter hoppa runt medan Micrsoft försöker boota ut hen från alla tjänster&hellip; Utkastad från Github, utkastad från Gitlab, tillbaka på nytt Github konto.]]></description>
-</item>
-<item>
-    <title>Säkerhetspodcasten #304 - Udda attacker</title>
-    <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_304_udda_attacker/</link>
-    <pubDate>Mon, 08 Jun 2026 07:55:00 &#43;0000</pubDate>
-    <author>Author</author>
-    <guid>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_304_udda_attacker/</guid>
-    <description><![CDATA[Knepiga och roliga attacker! Copy.Fail, En Liten Stor Git, Tunnelvision, Phreaking, RollJam, Hacka MEMS, Ljud från Bild, Coldboot attacker, Rowhammer. Alla i podden har några attacker i åtanke som vi kan förklara i ganska enkla ord, trotts att den ny och hjärnböjande när den kom!
-Inspirerat av gamla Säkerhetspodcasten #3 - Udda Attackvektorer men nyare, mer aktuellt, och lite flummigare! Allt konstigt är öppet för bussiness:
-udda attackvektorer, konstiga exploitprimitiver, pinsamt att vi och ingen annan såg hotbilden!]]></description>
 </item>
 </channel>
 </rss>

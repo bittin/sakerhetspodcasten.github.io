@@ -3,7 +3,17 @@
         <title>tema - Tag - Säkerhetspodcasten</title>
         <link>https://sakerhetspodcasten.se/tags/tema/</link>
         <description>tema - Tag - Säkerhetspodcasten</description>
-        <generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Mon, 23 Nov 2026 12:50:00 &#43;0000</lastBuildDate><atom:link href="https://sakerhetspodcasten.se/tags/tema/" rel="self" type="application/rss+xml" /><item>
+        <generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Mon, 14 Dec 2026 08:42:00 &#43;0000</lastBuildDate><atom:link href="https://sakerhetspodcasten.se/tags/tema/" rel="self" type="application/rss+xml" /><item>
+    <title>Säkerhetspodcasten #314 - Artificiell Intelligens</title>
+    <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_314_artificiell_intelligens/</link>
+    <pubDate>Mon, 14 Dec 2026 08:42:00 &#43;0000</pubDate>
+    <author>Author</author>
+    <guid>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_314_artificiell_intelligens/</guid>
+    <description><![CDATA[AI för angripare, bug-bounties, attackmål, försvarare! FBI-varningen om Artex gör en uppföljning av AI-temat aktuellt!
+Diskussionspunkter:
+AI ur angriparperspektiv – Hur AI kan användas offensivt vid red teaming och penetrationstestning (som uppföljning på tidigare avsnitt om Mythos och Curl från maj). AI i bug bounty-kontext – Hur bug bounty-världen har förändrats sedan AI kom in i bilden och om den fortfarande finns kvar. AI som attackyta – Sårbarheter i moderna AI-plattformar, såsom agent corruption, prompt injections och manipulation.]]></description>
+</item>
+<item>
     <title>Säkerhetspodcasten #312 - Vulnpocalypse Now</title>
     <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_312_vulnpocalypse_now/</link>
     <pubDate>Mon, 23 Nov 2026 12:50:00 &#43;0000</pubDate>
@@ -93,16 +103,6 @@ Lyssna mp3, längd: 01:00:58 Plugs Informell afterwork, spelat in 300 avsnitt fi
     <guid>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_295_startupsakerhet/</guid>
     <description><![CDATA[En startup hörde av sig med hur vi ser på att säkerhet är för dyrt för många mindre kunder. Vi försöker säga något klokt.
 Lyssna mp3, längd: 43:03 Innehåll &lt;NAMN&gt; heter jag och är CTO för ett mindre startup. Vi jobbar inom &lt;BRANCH&gt; kan man säga. För att sätta lite perspektiv på saker så omsätter vårt bolag ca &lt;BELOPP&gt; SEK och vi är &lt;ANTAL_ANSTÄLLDA&gt; anställda, varav 4 är utvecklare (två på frontend och två på backend).]]></description>
-</item>
-<item>
-    <title>Säkerhetspodcasten #293 - Molnet Har Fallit</title>
-    <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_293_molnet_har_fallit/</link>
-    <pubDate>Mon, 24 Nov 2025 12:15:00 &#43;0000</pubDate>
-    <author>Author</author>
-    <guid>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_293_molnet_har_fallit/</guid>
-    <description><![CDATA[Molnet har fallit. Två stora hyperscalers har gått ner. AWS står och brinner. Zombies vandrar runt i Azure&rsquo;s datahallar. Säkerhetspodcasten försöker leda dig genom den post-apokalyps vi nu lever i, tiden efter att molnet gick ner.
-Körde du EKG över AWS? Styrde du sängvärmen via AWS? Kunde du inte hämta ut dina barn för att Azure vägrade dig checka ut dem från kommunens system?
-Lyssna mp3, längd: 54:07 AWS brinner: US-EAST-1 har fallit DynamoDB Service Disruption.]]></description>
 </item>
 </channel>
 </rss>
