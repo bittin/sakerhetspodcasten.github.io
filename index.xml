@@ -3,9 +3,20 @@
         <title>Säkerhetspodcasten</title>
         <link>https://sakerhetspodcasten.se/</link>
         <description>Säkerhetspodcasten - Sveriges första? podcast om IT-säkerhet</description>
-        <generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Mon, 14 Dec 2026 08:42:00 &#43;0000</lastBuildDate>
+        <generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Mon, 21 Dec 2026 17:50:00 &#43;0000</lastBuildDate>
             <atom:link href="https://sakerhetspodcasten.se/index.xml" rel="self" type="application/rss+xml" />
         <item>
+    <title>Säkerhetspodcasten #315 - Ostrukturerat V.52</title>
+    <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_315_ostrukturerat_v_52/</link>
+    <pubDate>Mon, 21 Dec 2026 17:50:00 &#43;0000</pubDate>
+    <author>Author</author>
+    <guid>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_315_ostrukturerat_v_52/</guid>
+    <description><![CDATA[Världen brinner, IIS buggarna som spelade roll, Kryptogeddon, BitLocker FastUnlock, Linux USB2Shell, Statligt spionprogram mot mobiler, Bryta dig ur äppel-sandlådan med bokmärken!
+Lyssna mp3, längd: 01:03:26 Plugs Nordics Identity Impact Day 2027 February 9, 2027. Riverton Hotel. Stora Badhusgatan 26, Göteborg. Världen brinner Integritetsskyddsmyndigheten (IMY) meddelar:
+Kraftig ökning av personuppgiftsincidenter som beror på dataintrång.
+Antalet anmälda personuppgiftsincidenter som beror på dataintrång har ökat kraftig under hösten 2026, framför allt vad gäller privat sektor.]]></description>
+</item>
+<item>
     <title>Säkerhetspodcasten #314 - Artificiell Intelligens</title>
     <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_314_artificiell_intelligens/</link>
     <pubDate>Mon, 14 Dec 2026 08:42:00 &#43;0000</pubDate>
@@ -96,16 +107,6 @@ Lyssna mp3, längd: 49:12 Plugs OWASP Gotheburg: BBQ with friends - Post summer 
     <guid>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_306_ostrukturerat_v_28/</guid>
     <description><![CDATA[Github actions/checkout, Hacker äger FIFA, Dataöverförings lagkaos, Windows (massa), Acer Wave&rsquo;s feta CVEs, Apple A12/A13 bootsäkerhet knäckt!
 Lyssna mp3, längd: 41:00 Plugs OWASP Gotheburg: BBQ with friends - Post summer kickoff Wednesday 26/8 - 17:00 BSides Göteborg Conference Date: 23th October Call For Paper: 4th July - 10th September Github actions/checkout: stoppar vissa typer av Pipeline Poisoning attacker Stoppa vissa typer av attacker mot Github CI Workflows via kontroller i actions/checkout:]]></description>
-</item>
-<item>
-    <title>Säkerhetspodcasten #305 - Ostrukturerat V.25</title>
-    <link>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_305_ostrukturerat_v_25/</link>
-    <pubDate>Wed, 17 Jun 2026 09:11:00 &#43;0000</pubDate>
-    <author>Author</author>
-    <guid>https://sakerhetspodcasten.se/posts/sakerhetspodcasten_305_ostrukturerat_v_25/</guid>
-    <description><![CDATA[Microsoft / Nighmare Eclipse drama, Bumsrake FreeBSD KTLS kernel sårbarhet, FFmpeg sårbarheter, CI/CD säkerhet: (Boost Security Labs, Bumblebee, Härda din NPM/Bun mot Supply Chain Hell), Arch User Repository (AUR) Supply Chain Hell, AI: (Facebook FAIL, Fable/Mythos, driver sårbarheter), Frostig webläsare!
-Lyssna:
-mp3, längd: 01:04:24 Microsoft&rsquo;s Nighmare Eclipse drama Nighmare Eclipse fortsätter hoppa runt medan Micrsoft försöker boota ut hen från alla tjänster&hellip; Utkastad från Github, utkastad från Gitlab, tillbaka på nytt Github konto.]]></description>
 </item>
 </channel>
 </rss>
